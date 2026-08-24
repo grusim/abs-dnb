@@ -22,7 +22,7 @@ dev = [
     "pre-commit>=4.0",
     # Same 0.15 line as the ruff-pre-commit hook, so on-demand `ruff` and the
     # commit hook format identically.
-    "ruff~=0.15.16",
+    "ruff>=0.15.16,<0.17.0",
 ]
 
 [build-system]
